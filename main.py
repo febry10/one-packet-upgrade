@@ -14,7 +14,7 @@ tonight, no special shopping.
 
 import os
 
-ENTRY = "Bloom the seasoning sachet in a spoonful of smoking oil until it crackles, then add the water — the broth turns brick-red and smells like a night market."
+ENTRY = "Bloom the seasoning sachet in a spoonful of smoking oil until it crackles, then add the water — the broth turns brick-red, slick with spice, and smells like a night market."
 
 
 def main() -> None:
